@@ -9,7 +9,7 @@
 Digital FM radio receiver (88.0–108.0 MHz) built on a Raspberry Pi Pico W in MicroPython for the DE2 course at VUT FEKT (2026). Combines an Si4703 FM tuner, a 128x64 SH1106 OLED display, and an EC11 rotary encoder with pushbutton for manual tuning, hardware seek, interactive band auto-scan, volume control, and live RDS decoding (station name and scrolling RadioText).
 
 - **Online API Documentation (Sphinx):** [GitHub Pages](https://daniil-yeriemieiev.github.io/pico-fm-receiver/) *(or [build locally](#building-sphinx-documentation-locally) from [`docs/sphinx/`](docs/sphinx/))*
-- **Demonstration Video (1–2 min):** Coming soon
+- **Demonstration Video:** [▶️ Click to watch the video](https://github.com/user-attachments/assets/628fd386-e7a5-4367-b143-a0b4b141cf06)
 - **Project Poster (A3):** [Download PDF](docs/poster.pdf)
      <details>
      <summary>Preview Poster</summary>
