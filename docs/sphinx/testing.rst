@@ -11,20 +11,20 @@ permanently. Upload ``lib/*.py`` first.
 
    * - Test
      - What it checks
-   * - ``test_fm.py``
+   * - :src:`test_fm.py <tests/test_fm.py>`
      - Chip ID 0x1242, band edges and clamping, tuning time below
        300 ms, seek across the band with an RSSI table, 20 s of RDS
        listening, volume and mute, longest ``poll`` / ``seek_update``
        call below 20 ms. Prints PASS / FAIL for every check.
-   * - ``test_encoder.py``
+   * - :src:`test_encoder.py <tests/test_encoder.py>`
      - Rotary encoder rotation and button.
-   * - ``test_enc_with_fm.py``
+   * - :src:`test_enc_with_fm.py <tests/test_enc_with_fm.py>`
      - First integration test of encoder and tuner.
-   * - ``test_enc_tune.py``
+   * - :src:`test_enc_tune.py <tests/test_enc_tune.py>`
      - The encoder tunes the radio 150 ms after the last step while
        ``poll()`` runs every 30 ms; prints frequency, RSSI, RDS counters,
        PI and station name twice per second.
-   * - ``test_rds_diag.py``
+   * - :src:`test_rds_diag.py <tests/test_rds_diag.py>`
      - 30 s on one station: RSSI, number of RDS groups, groups with
        errors, PI and name. Used to compare reception with and without
        headphones. Expected on a good station: about 11 groups per second.

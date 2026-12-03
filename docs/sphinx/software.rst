@@ -13,25 +13,25 @@ Modules
 
    * - File
      - Purpose
-   * - ``src/boot.py``
+   * - :src:`src/boot.py`
      - Holds the Si4703 in reset at power-up, enables garbage collection.
-   * - ``src/main.py``
+   * - :src:`src/main.py`
      - Configuration constants, serial logging, and multi-rate superloop.
-   * - ``src/multi_button.py``
+   * - :src:`src/multi_button.py`
      - Gesture recognition (:class:`multi_button.MultiFunctionButton`):
        single click, double click, and hold.
-   * - ``src/radio_ui.py``
+   * - :src:`src/radio_ui.py`
      - OLED renderer (:class:`radio_ui.RadioUI`): 3x3 normal view and
        scrollable Auto-Scan table.
-   * - ``src/station_store.py``
+   * - :src:`src/station_store.py`
      - Session-only CSV cache (:class:`station_store.StationStore`) for
        auto-scan results.
-   * - ``lib/fm_tuner.py``
+   * - :src:`lib/fm_tuner.py`
      - Si4703 driver :class:`fm_tuner.FmTuner`: tune, seek, RSSI,
        RDS station name and RadioText.
-   * - ``lib/rotary.py``, ``lib/rotary_irq_rp2.py``
+   * - :src:`lib/rotary.py`, :src:`lib/rotary_irq_rp2.py`
      - Rotary encoder driver (Mike Teachman, MIT).
-   * - ``lib/sh1106.py``, ``lib/gpio_devices.py``
+   * - :src:`lib/sh1106.py`, :src:`lib/gpio_devices.py`
      - OLED and button classes from the course (T. Fryza, MIT).
 
 Timing plan

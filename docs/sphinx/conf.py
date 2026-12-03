@@ -17,7 +17,12 @@ extensions = [
     "sphinx.ext.autodoc",
     "sphinx.ext.napoleon",
     "sphinx.ext.viewcode",
+    "sphinx.ext.extlinks",
 ]
+
+# :src:`path` links to a file on GitHub
+SOURCE_URL = "https://github.com/daniil-yeriemieiev/pico-fm-receiver/blob/main/"
+extlinks = {"src": (SOURCE_URL + "%s", "%s")}
 
 # The drivers combine constants with "|" at import time (const(), Pin.IRQ_*),
 # so these stubs return real integers; a plain mock object cannot do that

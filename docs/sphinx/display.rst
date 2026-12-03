@@ -2,8 +2,8 @@ OLED display
 ============
 
 The 128x64 SH1106 OLED is connected to I2C0 (``GP4`` / ``GP5``, 400 kHz).
-The screens are drawn by :class:`radio_ui.RadioUI` with the 8x8 pixel
-font. The display is redrawn every 100 ms, or after 50 ms when the state
+The screens are drawn by :class:`radio_ui.RadioUI`
+(source: :src:`src/radio_ui.py`) with the 8x8 pixel font. The display is redrawn every 100 ms, or after 50 ms when the state
 has changed.
 
 Normal mode
@@ -15,14 +15,14 @@ The screen is divided into 3 rows and 3 columns (row.column).
 
     x:  0          44                          127
    y=0  +---------+-------------------------------+
-        | 1.1     | 1.2 - 1.3                     |
-        | [|||]34 | KISS     (station name)       |
+        | 1.1     | 1.2 - 1.3                     |  Row 1 (y 0-19)
+        | [|||]34 | KISS     (RDS PS / SEEKING..) |
    y=20 +---------+-------------------------------+
-        | 2.1     | 2.2 - 2.3                     |
-        |  88.3   | Now playi (RadioText)         |
+        | 2.1     | 2.2 - 2.3                     |  Row 2 (y 21-41)
+        |  88.3   | Now playing... (RT marquee)   |
         |  -----  |                               |
    y=42 +---------+-------------------------------+
-        | 3.1     | 3.2 - 3.3                     |
+        | 3.1     | 3.2 - 3.3                     |  Row 3 (y 43-63)
         |  <)))   | [########----]  10            |
    y=63 +---------+-------------------------------+
 
@@ -67,11 +67,11 @@ row is drawn with inverted colours.
 
     x:  0    19        63                      127
    y=0  +-----------------------------------------+
-        | RS  FREQ     RDS                   2/5  |
+        | RS  FREQ     RDS                   2/12 |  Header (or "SCAN  95.1 [4]")
    y=10 +-----------------------------------------+
-        | 34  88.1     IMPULS                     |
-        |[41  88.3     KISS                      ]|
-        | 28  95.1     R-ZURNAL                   |
+        | 34  87.6     IMPULS                     |
+        |[41  88.3     KISS    ]                  |  Inverted highlight bar
+        | 28  95.1     R-ZURNAL                   |  (up to 5 visible rows)
         | 22  99.4     ---                        |
         | 37 105.5     EVROPA 2                   |
    y=63 +-----------------------------------------+

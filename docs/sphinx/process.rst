@@ -6,9 +6,9 @@ This page describes what the program does from power-up to shutdown.
 Start-up
 --------
 
-#. ``boot.py`` holds the Si4703 reset pin ``GP16`` low, so the tuner is
+#. :src:`boot.py <src/boot.py>` holds the Si4703 reset pin ``GP16`` low, so the tuner is
    silent, and runs the garbage collector.
-#. ``main.py`` deletes a session file left over from an earlier run.
+#. :src:`main.py <src/main.py>` deletes a session file left over from an earlier run.
 #. :meth:`fm_tuner.FmTuner.start` resets the tuner into I2C mode, starts
    the crystal oscillator and configures the chip (about 0,6 s). It
    raises ``OSError`` if the chip is not found.
