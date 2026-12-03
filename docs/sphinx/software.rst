@@ -1,27 +1,8 @@
 Software
 ========
 
-Controls
---------
-
-**Normal mode:**
-
-* **Rotate:** tune 88,0 to 108,0 MHz (100 kHz steps, wrap-around) or
-  adjust volume (0 to 15; 0 mutes). Rapid rotation defers the blocking
-  ``tune()`` call by 120 ms so no encoder steps are dropped.
-* **Single click:** toggle encoder control between frequency and volume.
-* **Press and hold:** seek to the next strong station (non-blocking).
-* **Double click:** open the Auto-Scan station menu.
-
-**Auto-Scan menu:**
-
-* **Single click:** start or stop a full-band auto-scan. Results are
-  written to a temporary session file (``autoscan_tmp.csv``), which is
-  deleted automatically when the program exits.
-* **Rotate:** scroll through discovered stations.
-* **Press and hold:** tune to the highlighted station and return to
-  normal mode.
-* **Double click:** exit back to normal mode (aborts an active scan).
+User controls are described in :doc:`controls`, the screens in
+:doc:`display` and the program flow in :doc:`process`.
 
 Modules
 -------
@@ -89,42 +70,6 @@ The program uses a multi-rate non-blocking superloop
      - throttled poll
      - 100 ms (50 ms min)
      - Redraws the framebuffer; the RadioText marquee moves every 250 ms.
-
-OLED layout
------------
-
-In normal mode, the 128x64 screen is divided into 3 rows and 3 columns
-(row.column). In Auto-Scan mode, the full screen displays a 5-row
-scrollable table (``RS | FREQ | RDS``) with an inverted highlight bar.
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 20 68
-
-   * - Zone
-     - Content
-     - Position (pixels) and notes
-   * - 1.1
-     - Signal strength
-     - Dynamic 0 to 4 bar icon at x = 2, y = 4; RSSI at x = 18, y = 6.
-   * - 1.2 to 1.3
-     - Station name
-     - x = 44, y = 6. RDS PS (up to 8 chars), "SEEKING.." or "NO RDS".
-   * - 2.1
-     - Frequency
-     - x = 0, y = 28, in MHz; underlined (y = 37) in frequency mode.
-   * - 2.2 to 2.3
-     - RadioText
-     - x = 44, y = 28, 10 characters, scrolling (250 ms step). Shown
-       after the complete text is received.
-   * - 3.1
-     - Speaker icon
-     - Dynamic icon at x = 2, y = 48: crossed out at 0, 1 to 3 waves
-       scaling with volume.
-   * - 3.2 to 3.3
-     - Volume
-     - Bar at x = 44, y = 50 (56x8 px), value at x = 106, y = 50;
-       underlined (y = 59) in volume mode.
 
 RDS decoding
 ------------

@@ -72,7 +72,7 @@ y=63 +---------+-------------------------------+
 | **1.1** | RSSI | Icon `(2, 4)`, value `(18, 6)` | Dynamic 0–4 bar icon scaling with RSSI + numeric value. |
 | **1.2 – 1.3** | Station Name | `(44, 6)` | RDS PS (up to 8 chars), `SEEKING..`, or `NO RDS`. |
 | **2.1** | Frequency | `(0, 28)` | Active/pending frequency in MHz; underlined (`y=37`) in Frequency mode. |
-| **2.2 – 2.3** | RadioText | `(44, 28)`, 10 chars | Scrolling RDS RT marquee (250 ms step) once fully received. |
+| **2.2 – 2.3** | RadioText | `(44, 28)`, 10 chars | Scrolling RDS RT marquee (250 ms step) once fully received; `- - -` while seeking or waiting. |
 | **3.1** | Speaker | `(2, 48)` | Dynamic icon: crossed out at `0`, 1–3 sound waves for low/mid/high volume. |
 | **3.2 – 3.3** | Volume | Bar `(44, 50)` (56x8), value `(106, 50)` | Progress bar + level (`0`–`15`); value underlined (`y=59`) in Volume mode. |
 
