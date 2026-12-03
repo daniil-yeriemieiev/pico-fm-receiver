@@ -2,7 +2,7 @@
 
 ![Platform](https://img.shields.io/badge/Platform-Raspberry%20Pi%20Pico%20W-C51A4A?logo=raspberrypi&logoColor=white)
 ![MicroPython](https://img.shields.io/badge/MicroPython-RP2040-2B2728?logo=micropython&logoColor=white)
-![Version](https://img.shields.io/badge/Version-v1.1.0-blue)
+![Version](https://img.shields.io/badge/Version-v1.1.1-blue)
 ![Docs](https://img.shields.io/badge/Docs-Sphinx-0A507A?logo=sphinx&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
