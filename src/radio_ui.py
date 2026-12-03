@@ -19,6 +19,7 @@ class RadioUI:
 
     MODE_FREQ = 0
     MODE_VOL = 1
+    RT_PLACEHOLDER = "- - -"  # shown until RadioText arrives
 
     def __init__(self, oled, vol_max=15, rt_scroll_ms=250, rt_window_chars=10):
         """
@@ -119,7 +120,8 @@ class RadioUI:
             - **1.1**: Dynamic RSSI icon + numeric value.
             - **1.2-1.3**: Station name (RDS PS) or seek status.
             - **2.1**: Active frequency (underlined in frequency mode).
-            - **2.2-2.3**: Scrolling RDS RadioText (RT).
+            - **2.2-2.3**: Scrolling RDS RadioText (RT), or ``- - -``
+              while seeking or waiting for the text.
             - **3.1**: Dynamic speaker / mute icon.
             - **3.2-3.3**: Volume bar + value (underlined in volume mode).
 
@@ -144,7 +146,10 @@ class RadioUI:
         self.oled.text(f"{display_freq:5.1f}", 0, 28)
         if control_mode == self.MODE_FREQ:
             self.oled.hline(0, 37, 40, 1)
-        rt_text = "" if radio.seeking else radio.rt
+        if radio.seeking or not radio.rt:
+            rt_text = self.RT_PLACEHOLDER
+        else:
+            rt_text = radio.rt
         self.oled.text(self._get_visible_rt(rt_text), 44, 28)
 
         # Row 3: dynamic speaker icon and volume bar

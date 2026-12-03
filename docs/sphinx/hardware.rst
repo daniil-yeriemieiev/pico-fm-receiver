@@ -58,7 +58,7 @@ display on a shared bus.
      - RST
      - GP16
      - digital out
-     - held low in ``boot.py`` (no start-up click)
+     - held low in :src:`boot.py <src/boot.py>` (no start-up click)
    * - EC11 encoder
      - CLK
      - GP14

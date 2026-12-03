@@ -26,6 +26,9 @@ Team
    :caption: Contents
 
    hardware
+   controls
+   display
+   process
    software
    testing
    api
